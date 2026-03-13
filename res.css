@@ -1,0 +1,72 @@
+#header{
+    background-image: url("https://media.istockphoto.com/id/944478708/photo/couple-eating-lunch-with-fresh-salad-and-appetizers.jpg?s=612x612&w=0&k=20&c=xZdIIHvakQrYCbR59RM8nrhEnw-xu4nE-BOeOhQPnck=");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 60px 0;
+}
+
+#header h1{
+    color: rgb(4, 4, 10);
+    font-size: 40px;
+    margin: 0;
+}
+
+#header p{
+    color: rgb(2, 2, 2);
+    font-size: 18px;
+}
+
+#menu-title{
+    text-align: center;
+    font-size: 28px;
+    margin-top: 30px;
+}
+
+#menu-line{
+    width: 80%;
+    margin: 10px auto 30px;
+    border: 1px solid violet;
+}
+
+#menu{
+    width: 90%;
+    margin: auto;
+}
+
+#menu-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid violet;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+
+#menu-item img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+#menu-item p{
+    flex: 1;
+    margin: 0 20px;
+    text-align: center;
+
+}
+
+#price{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#footer{
+    background-color: rgb(80, 80, 53);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    clear: both;
+}
